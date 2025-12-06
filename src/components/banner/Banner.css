@@ -1,0 +1,149 @@
+.banner-container {
+    width: 100%;
+    padding: 0 160px 32px;
+  }
+  
+  .banner-content {
+    background: linear-gradient(135deg, #211c24 0%, #211c24 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 88px 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .banner-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 30% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  
+  .banner-text {
+    max-width: 400px;
+    z-index: 1;
+  }
+  
+  .banner-subtitle {
+    font-size: 25px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+    opacity: 0.9;
+  }
+  
+  .banner-title {
+    font-size: 72px;
+    font-weight: 200;
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    letter-spacing: -2px;
+  }
+  
+  .banner-highlight {
+    font-weight: 300;
+  }
+  
+  .banner-description {
+    font-size: 16px;
+    color: #d1d5db;
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
+  
+  .banner-btn {
+    padding: 16px 56px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .banner-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(255, 255, 255, 0.2);
+  }
+  
+  .banner-image {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .banner-image img {
+    width: 406px;
+    height: 450px;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.3));
+  }
+  
+  @media (max-width: 1400px) {
+    .banner-container {
+      padding: 0 80px 32px;
+    }
+  }
+  
+  @media (max-width: 1200px) {
+    .banner-container {
+      padding: 0 40px 32px;
+    }
+    
+    .banner-content {
+      padding: 60px 40px;
+    }
+    
+    .banner-title {
+      font-size: 56px;
+    }
+    
+    .banner-image img {
+      width: 320px;
+      height: 360px;
+    }
+  }
+  
+  @media (max-width: 968px) {
+    .banner-content {
+      flex-direction: column;
+      text-align: center;
+      padding: 48px 32px;
+    }
+    
+    .banner-text {
+      max-width: 100%;
+      margin-bottom: 40px;
+    }
+    
+    .banner-image img {
+      width: 280px;
+      height: 320px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .banner-container {
+      padding: 0 20px 24px;
+    }
+    
+    .banner-title {
+      font-size: 42px;
+    }
+    
+    .banner-subtitle {
+      font-size: 20px;
+    }
+    
+    .banner-description {
+      font-size: 14px;
+    }
+  }
